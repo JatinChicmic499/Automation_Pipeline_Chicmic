@@ -1,0 +1,7 @@
+apache-airflow
+apache-airflow-providers-papermill
+pymongo
+requests
+pyyaml
+papermill
+jupyter

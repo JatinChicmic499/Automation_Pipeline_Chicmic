@@ -1,0 +1,19 @@
+clinicaltrials:
+  api_url: "https://clinicaltrials.gov/api/v2/studies"
+  max_records: 1000
+
+llm:
+  batch_wait_seconds: 60
+  max_wait_seconds: 600
+
+mongodb:
+  uri: "mongodb://localhost:27017"
+  db: "clinical_trials"
+  collection: "processed_trials"
+
+paths:
+  raw: "data/raw"
+  concatenated: "data/concatenated"
+  llm_batches: "data/llm_batches"
+  normalized: "data/normalized"
+  final: "data/final"
